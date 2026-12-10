@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="uk" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфоліо Захара Щербини — розробника-початківця. Навчальні вебпроєкти, технології та контакти.">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Захар Щербина — майбутній Full Stack Developer</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/theme-init.js"></script>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container" aria-label="Головна навігація">
+      <a class="navbar-brand brand" href="#home"><span class="brand-mark" aria-hidden="true">z.</span><span>Захар<span class="brand-extension"> / dev</span></span></a>
+      <div class="nav-controls order-lg-3">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Увімкнути темну тему" aria-pressed="false"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13a8.5 8.5 0 0 1-9.5-9.5A8.5 8.5 0 1 0 20.5 13Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation" aria-controls="main-navigation" aria-expanded="false" aria-label="Відкрити меню"><span class="navbar-toggler-icon"></span></button>
+      </div>
+      <div class="collapse navbar-collapse justify-content-center" id="main-navigation">
+        <ul class="navbar-nav align-items-lg-center gap-lg-4">
+          <li class="nav-item"><a class="nav-link" href="#about">Про мене</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stack">Технології</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Проєкти</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Контакти</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="row align-items-center gy-5 gx-xl-5">
+          <div class="col-lg-7 hero-copy">
+            <p class="eyebrow"><span class="short-line" aria-hidden="true"></span> ПОРТФОЛІО РОЗРОБНИКА</p>
+            <h1 id="hero-title">Привіт, я <span class="name-display">Захар.</span><br>Перетворюю ідеї<br><span class="accent-text">на вебсайти.</span></h1>
+            <p class="hero-description"><span class="full-name">Захар Щербина</span> · майбутній <strong>Full Stack Developer</strong>.<br>Вивчаю розробку, експериментую з інтерфейсами<br class="d-none d-xl-block"> та втілюю нові знання в навчальних проєктах.</p>
+            <div class="hero-actions d-flex flex-wrap gap-3"><a class="btn btn-accent" href="#projects">Мої проєкти</a><a class="btn btn-outline-custom" href="#contact">Зв’язатися</a></div>
+            <div class="hero-footnote"><span class="code-icon" aria-hidden="true">&lt;/&gt;</span><span>Від першого рядка — до власного продукту</span></div>
+          </div>
+          <div class="col-lg-5">
+            <div class="developer-scene" aria-label="Картка розробника Захара">
+              <div class="scene-grid" aria-hidden="true"></div>
+              <span class="scene-label">LEARN. BUILD. REPEAT.</span>
+              <div class="developer-card">
+                <div class="editor-toolbar"><div class="editor-dots" aria-hidden="true"><i></i><i></i><i></i></div><span>developer.js</span><span class="editor-language">JS</span></div>
+                <div class="editor-code" aria-hidden="true"><div><span class="line-number">1</span><span><b>const</b> developer = {</span></div><div><span class="line-number">2</span><span>&nbsp; name: <em>'Захар'</em>,</span></div><div><span class="line-number">3</span><span>&nbsp; role: <em>'Future Full Stack'</em>,</span></div><div><span class="line-number">4</span><span>&nbsp; mindset: <em>'keep learning'</em>,</span></div><div><span class="line-number">5</span><span>&nbsp; learning: <strong>true</strong></span></div><div><span class="line-number">6</span><span>};</span></div><div class="code-space"><span class="line-number">7</span><span></span></div><div><span class="line-number">8</span><span>developer.<mark>buildSomething</mark>();</span></div><div><span class="line-number">9</span><span class="code-comment">// наступний проєкт — попереду</span></div></div>
+                <div class="editor-footer"><span class="branch-icon" aria-hidden="true">⑂</span> main <span class="editor-ready">Learning in progress</span></div>
+              </div>
+              <div class="floating-tag tag-html"><span aria-hidden="true">&lt;/&gt;</span> HTML & CSS</div>
+              <div class="floating-tag tag-bootstrap"><span aria-hidden="true">B</span> Bootstrap 5</div>
+              <div class="scene-caption"><span class="spark" aria-hidden="true">✳</span> Маленькі кроки.<br>Справжній прогрес.</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-bottom"><span>Створено з цікавістю до деталей</span><a href="#about">Познайоммося ближче <span aria-hidden="true">+</span></a></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5 reveal"><p class="eyebrow">ТРОХИ ПРО МЕНЕ</p><h2 id="about-title">Цікавість, яка<br>перетворюється<br><span class="accent-text">на код.</span></h2><p class="section-note">Навчаюся. Пробую. Удосконалюю.</p></div>
+          <div class="col-lg-7 reveal"><p class="about-lead">Мене звати <span class="name-display">Захар Щербина</span>. Я на початку свого шляху в розробці та хочу навчитися створювати зручні цифрові продукти.</p><p class="muted">Мені цікаво, як звичайна ідея стає сайтом, яким можна користуватися. Програмування дає можливість поєднувати логіку, творчість і постійне навчання.</p><div class="about-points"><div><span class="point-symbol" aria-hidden="true">{ }</span><h3>Що цікавить</h3><p>Вебінтерфейси, інтерактивність і те, як працює серверна частина.</p></div><div><span class="point-symbol" aria-hidden="true">✳</span><h3>До чого прагну</h3><p>Розвиватися до Full Stack Developer і створювати власні повноцінні застосунки.</p></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stack-section" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow">МІЙ НАБІР ІНСТРУМЕНТІВ</p><h2 id="stack-title">Технології в роботі</h2></div><p class="muted">Практикую основи сьогодні.<br>Розширюю можливості завтра.</p></div>
+        <div class="row g-3 tech-grid">
+          <div class="col-6 col-lg-3 reveal"><article class="tech-card"><span class="tech-symbol html-symbol" aria-hidden="true">&lt;/&gt;</span><h3>HTML5</h3><p>Структура та семантика</p><span class="skill-state">Практикую</span></article></div>
+          <div class="col-6 col-lg-3 reveal"><article class="tech-card"><span class="tech-symbol css-symbol" aria-hidden="true">#</span><h3>CSS3</h3><p>Стилі й адаптивність</p><span class="skill-state">Практикую</span></article></div>
+          <div class="col-6 col-lg-3 reveal"><article class="tech-card"><span class="tech-symbol js-symbol" aria-hidden="true">JS</span><h3>JavaScript</h3><p>Логіка та взаємодія</p><span class="skill-state">Вивчаю</span></article></div>
+          <div class="col-6 col-lg-3 reveal"><article class="tech-card"><span class="tech-symbol bs-symbol" aria-hidden="true">B</span><h3>Bootstrap 5</h3><p>Сітка та компоненти</p><span class="skill-state">Практикую</span></article></div>
+        </div>
+        <div class="tool-strip reveal"><span class="tool-strip-label">ЩОДЕННІ ІНСТРУМЕНТИ</span><span>Git & GitHub</span><span>VS Code</span><span>WebStorm</span><span>DevTools</span></div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow">ВІД ТЕОРІЇ ДО ПРАКТИКИ</p><h2 id="projects-title">Маленькі проєкти.<br>Реальні можливості.</h2></div><p class="muted projects-intro">Три навчальні демопроєкти цього портфоліо.<br>Відкрий, спробуй та подивись, як вони працюють.</p></div>
+        <div class="project-filters" role="group" aria-label="Фільтрувати проєкти за технологією"><button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Усі проєкти <span>3</span></button><button class="filter-button" type="button" data-filter="bootstrap" aria-pressed="false">Bootstrap</button><button class="filter-button" type="button" data-filter="javascript" aria-pressed="false">JavaScript</button><button class="filter-button" type="button" data-filter="css" aria-pressed="false">CSS</button></div>
+        <p class="visually-hidden" id="filter-status" role="status"></p>
+        <div class="row g-4" id="project-list">
+          <div class="col-md-6 col-xl-4 project-item" data-technologies="bootstrap javascript"><article class="project-card"><a class="project-preview preview-notes" href="projects/noteflow/index.html" aria-label="Відкрити демопроєкт NoteFlow"><div class="mini-window"><div class="mini-title"><b>NoteFlow<span>.</span></b><span>+ Нотатка</span></div><div class="mini-search">Знайти думку...</div><div class="mini-notes"><div><i></i><b>Ідеї для проєкту</b><p>Зберігати головне.<br>Створювати нове.</p></div><div><i></i><b>План на сьогодні</b><p>Трохи коду.<br>Трохи натхнення.</p></div></div></div></a><div class="project-content"><div class="project-tags"><span>Bootstrap</span><span>JavaScript</span></div><h3>NoteFlow</h3><p>Простір для думок: створення, редагування, пошук і збереження нотаток у браузері.</p><div class="project-links"><a class="project-open" href="projects/noteflow/index.html">Відкрити проєкт</a><a href="assets/downloads/noteflow-source.zip" download aria-label="Завантажити код NoteFlow">&lt;/&gt; Код</a></div></div></article></div>
+          <div class="col-md-6 col-xl-4 project-item" data-technologies="javascript css"><article class="project-card"><a class="project-preview preview-focus" href="projects/focus/index.html" aria-label="Відкрити демопроєкт Focus"><div class="mini-focus"><span class="mini-focus-label">ЧАС ДЛЯ ВАЖЛИВОГО</span><div class="mini-clock">25<span>:</span>00</div><span class="mini-start">Почати фокус</span><div class="mini-focus-bottom"><i></i><i></i><i></i><i></i></div></div></a><div class="project-content"><div class="project-tags"><span>JavaScript</span><span>CSS</span></div><h3>Focus</h3><p>Таймер для зосередженої роботи: сесії по 25 хвилин, короткі перерви та пауза.</p><div class="project-links"><a class="project-open" href="projects/focus/index.html">Відкрити проєкт</a><a href="assets/downloads/focus-source.zip" download aria-label="Завантажити код Focus">&lt;/&gt; Код</a></div></div></article></div>
+          <div class="col-md-6 col-xl-4 project-item" data-technologies="css javascript"><article class="project-card"><a class="project-preview preview-colors" href="projects/colorlab/index.html" aria-label="Відкрити демопроєкт ColorLab"><div class="mini-palette-heading"><b>ColorLab</b><span>Знайди своє поєднання</span></div><div class="mini-palette"><div style="--swatch:#c6b4f4"><span>#C6B4F4</span></div><div style="--swatch:#8060c9"><span>#8060C9</span></div><div style="--swatch:#dae8a9"><span>#DAE8A9</span></div><div style="--swatch:#f4c9b1"><span>#F4C9B1</span></div></div></a><div class="project-content"><div class="project-tags"><span>CSS</span><span>JavaScript</span></div><h3>ColorLab</h3><p>Генератор кольорових палітр: нові поєднання, фіксація кольорів і копіювання HEX.</p><div class="project-links"><a class="project-open" href="projects/colorlab/index.html">Відкрити проєкт</a><a href="assets/downloads/colorlab-source.zip" download aria-label="Завантажити код ColorLab">&lt;/&gt; Код</a></div></div></article></div>
+        </div>
+        <div class="projects-footer"><span>Кожен проєкт — новий крок у навчанні.</span><a href="https://github.com/Zaharr3377" target="_blank" rel="noopener noreferrer">Мій GitHub</a></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container"><div class="contact-panel reveal"><div class="contact-copy"><p class="eyebrow">ЗАЛИШАЙМОСЯ НА ЗВ’ЯЗКУ</p><h2 id="contact-title">Гарні ідеї починаються<br>з простого «привіт».</h2><p>Напиши мені про свою ідею або навчальний проєкт.<br>Буду радий обміну досвідом і новим знайомствам.</p><a class="contact-email" href="mailto:f8011445@gmail.com">f8011445@gmail.com</a><div class="d-flex flex-wrap gap-3"><a class="btn btn-dark-custom" href="https://github.com/Zaharr3377" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.09c-3.12.68-3.78-1.33-3.78-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.71-1.52-2.49-.28-5.11-1.25-5.11-5.55 0-1.22.44-2.22 1.15-3-.12-.29-.5-1.42.11-2.95 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.53.23 2.66.11 2.95.71.78 1.15 1.78 1.15 3 0 4.31-2.63 5.27-5.13 5.55.4.35.76 1.03.76 2.08v3.09c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>Профіль GitHub</a><button class="btn btn-contact-outline" id="copy-profile" type="button">Скопіювати посилання</button></div><p id="copy-status" class="copy-status" role="status"></p></div><div class="contact-art" aria-hidden="true">hello<span>.</span><div>&lt;let’s build something&gt;</div></div></div></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container d-flex flex-wrap align-items-center justify-content-between gap-3"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">z.</span><span>Захар / dev</span></a><p>© <span id="year">2026</span> Захар Щербина. Створено з увагою до деталей.</p><a href="#home">На початок</a></div></footer>
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
